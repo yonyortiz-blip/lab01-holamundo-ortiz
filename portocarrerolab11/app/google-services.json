@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "511135724128",
+    "project_id": "portocarrero-lab11",
+    "storage_bucket": "portocarrero-lab11.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:511135724128:android:c66bb452074d3014b54905",
+        "android_client_info": {
+          "package_name": "com.example.portocarrero_lab11"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBmLtlrwUQpfcBM1DHY13OHNRegMDLlspY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
